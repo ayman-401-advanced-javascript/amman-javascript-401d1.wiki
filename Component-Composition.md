@@ -10,4 +10,4 @@ Let's say we are building a component AlbumCard. Each album card will have vario
 
 ## React Router
 React Router is the go-to library for routing in React and is basically used by every React developer out there. At first, especially for the new React devs, it seems too easy, as we are only concerned with basic routing that requires some basic concepts like Route, Link, NavLink, BrowserRouter.
-While developing a recent application that involved React Router, I learned some new stuff which I would like to share with you people. So without any further ado, let’s begin.
+While developing a recent application that involved React Router.
